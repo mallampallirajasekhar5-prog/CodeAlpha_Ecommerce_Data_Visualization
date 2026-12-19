@@ -1,0 +1,8 @@
+# Tableau temporary files
+*.twbr
+*.tmp
+*.log
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
